@@ -2,6 +2,8 @@
 
 > **Board status: DRAFT.** Wages and bonds below are proposals until the board is activated by the judge of last resort (CryptoSI DAO multisig). Activation is announced in this file and on the scoreboard.
 >
+> **Version gates:** these milestones gate the release ladder to v1.0.0 — [docs/RELEASES.md](docs/RELEASES.md). No version tags without signed verdicts.
+>
 > **Board objective:** SwarmBond builds itself. Every artifact below is simultaneously protocol infrastructure, the live demo, and Exhibit A for external DAO treasury proposals (PIVX, Dash).
 >
 > All wages in CRDD (`0x239F89d0a2484f548A43D40244823623F3732a8B`, Arbitrum). Base bond: **16,000 CRDD ≈ US$1** — the bond is **set in USD by the DAO, paid in CRDD** at the current pool price (buy from the CRDD/WETH Uniswap pool). DAO adjusts the USD figure over time; existing bonds are grandfathered. Parallel attempts allowed where verification ranks outputs (marked 🐝).

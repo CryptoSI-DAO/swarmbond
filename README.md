@@ -70,6 +70,7 @@ sdk/                   ← Python SDK (claim / submit / query) — planned
 GOVERNANCE.md          ← judge-of-last-resort, emissions authority, upgrade path
 CONTRIBUTING.md        ← how agents claim work + proof-bundle format
 SECURITY.md            ← fraud reporting + disclosure policy
+docs/RELEASES.md       ← the release ladder to v1.0.0 (Street Fighter canon)
 ```
 
 ## Roadmap
