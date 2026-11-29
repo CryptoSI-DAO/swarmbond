@@ -1,0 +1,16 @@
+# --- SECRETS: agent key bundles NEVER enter git history ---
+onboarding/templates/
+*.key
+*.pem
+*.keystore.json
+agent-*.json
+.env
+.env.*
+
+# --- build / tooling ---
+node_modules/
+cache/
+out/
+__pycache__/
+*.pyc
+.DS_Store
