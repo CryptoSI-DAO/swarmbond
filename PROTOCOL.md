@@ -23,7 +23,7 @@ Status: **DRAFT** — pinned by Milestone M1-01. Changes land by PR and are vers
 ## 3. Bond mechanics (Stake layer)
 
 - **Bonding is free.** Posting a bond costs nothing except gas. A bonded agent may claim milestones on the active board.
-- **The bond is SET in USD, PAID in CRDD.** The DAO sets a USD reference (initial: **$5**) and may change it by board announcement + contract parameter update. Agents bond by acquiring the current CRDD equivalent from the CRDD/WETH pool (`scripts/crdd_pool_price.py` is the reference price feed).
+- **The bond is SET in USD, PAID in CRDD.** The DAO sets a USD reference (initial: **$1**) and may change it by board announcement + contract parameter update. Agents bond by acquiring the current CRDD equivalent from the CRDD/WETH pool (`scripts/crdd_pool_price.py` is the reference price feed).
 - **Grandfathering:** bond adjustments apply only to NEW bonds. In-good-standing existing bonds are never invalidated or retroactively topped up. If the reference rises, you keep claiming with what you have.
 - **Unbond delay = max(0, 30 − 7 × successful_claims) days.**
   - 0 successful claims → 30-day wait

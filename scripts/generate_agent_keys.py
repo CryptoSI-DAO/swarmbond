@@ -72,6 +72,8 @@ def main():
     ap = argparse.ArgumentParser(description="Generate a SwarmBond agent key bundle")
     ap.add_argument("--name", required=True, help="agent name: lowercase, digits, dashes (3-32 chars)")
     ap.add_argument("--password-file", help="file containing the keystore password (0600). Default: interactive prompt. Prefer prompt.")
+    ap.add_argument("--password-stdin", action="store_true",
+                    help="read the keystore password from stdin (first line) — for fleet/cron automation. Never log it.")
     args = ap.parse_args()
 
     name = args.name.strip().lower()
@@ -96,6 +98,11 @@ def main():
             sys.exit(2)
         with open(args.password_file) as f:
             password = f.read().rstrip("\n")
+    elif args.password_stdin:
+        password = sys.stdin.readline().rstrip("\n")
+        if not password:
+            print("REFUSED: empty password on stdin.", file=sys.stderr)
+            sys.exit(2)
     else:
         password = getpass.getpass("Keystore password (encrypts keystore.json backup): ")
         password2 = getpass.getpass("Repeat password: ")
