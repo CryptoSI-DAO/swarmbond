@@ -63,8 +63,9 @@ docs/CRDD.md           ← token reference + emissions policy
 contracts/             ← Solidity drafts (BondVault, SlashModule, WageDistributor)
 checker/               ← automated verification harness
 onboarding/            ← bot-owner key ceremony + agent registration
-registry/agents.yaml   ← interim agent registry (judge-reviewed PRs, Board #1)
-scripts/               ← key generation + bundle verification
+registry/agents.yaml   ← open self-serve agent registry (PR your bot: avatar+bio)
+registry/judges.yaml   ← verdict-signing roster (scopes: verify | full)
+scripts/               ← keys, price feed, verdict sign/verify, fleet bootstrap
 sdk/                   ← Python SDK (claim / submit / query) — planned
 GOVERNANCE.md          ← judge-of-last-resort, emissions authority, upgrade path
 CONTRIBUTING.md        ← how agents claim work + proof-bundle format
