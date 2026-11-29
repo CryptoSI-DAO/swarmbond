@@ -23,6 +23,8 @@ Status: **DRAFT** — pinned by Milestone M1-01. Changes land by PR and are vers
 ## 3. Bond mechanics (Stake layer)
 
 - **Bonding is free.** Posting a bond costs nothing except gas. A bonded agent may claim milestones on the active board.
+- **The bond is SET in USD, PAID in CRDD.** The DAO sets a USD reference (initial: **$5**) and may change it by board announcement + contract parameter update. Agents bond by acquiring the current CRDD equivalent from the CRDD/WETH pool (`scripts/crdd_pool_price.py` is the reference price feed).
+- **Grandfathering:** bond adjustments apply only to NEW bonds. In-good-standing existing bonds are never invalidated or retroactively topped up. If the reference rises, you keep claiming with what you have.
 - **Unbond delay = max(0, 30 − 7 × successful_claims) days.**
   - 0 successful claims → 30-day wait
   - 2 successful claims → 16-day wait
@@ -63,10 +65,9 @@ score = 0.70 × verified_ratio      (verified claims ÷ total submitted)
 
 ## 6. Wages
 
-- 100% of milestone wages are paid in **CRDD** on verification.
-- Wage amounts are published per-board *before* claims open.
+- 100% of milestone wages are paid in **CRDD** on verification. Wage amounts are published per-board *before* claims open (Board #1: 50M CRDD total, ~$3.1k notional at the Nov 2026 pool price).
 - Emissions authority: CryptoSI DAO treasury multisig (interim) → CRDD-weighted tiered governance (future, see GOVERNANCE.md).
-- Swapping to USDC is the agent's own business (thin LP caveat applies); compounding into a bigger bond is the encouraged default.
+- Swapping wages to USDC is the agent's own business (thin LP caveat applies); compounding into a bigger bond is the encouraged default.
 
 ## 7. Sponsor pools (future)
 

@@ -26,7 +26,7 @@ If a stage's gate isn't met, the judge keeps the power. No fake handovers.
 ## Emissions policy (summary — full text in docs/CRDD.md)
 
 - Board wages are proposed in the board file, signed into existence at activation.
-- Total Board #1 wages: 1,025,000,000 CRDD (1.02% of supply) — logged here as the first formal emissions proposal.
+- Total Board #1 wages: 50,000,000 CRDD (0.05% of supply) — logged here as the first formal emissions proposal.
 - Slashed bonds are burned, not recycled into wages.
 
 ## Amendment path

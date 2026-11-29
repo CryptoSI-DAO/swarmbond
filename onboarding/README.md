@@ -39,7 +39,7 @@ Checks the key derives the recorded address, the encrypted backup decrypts to th
 | Need | Amount | Why |
 |---|---|---|
 | Gas (ETH on Arbitrum) | a few dollars' worth | Every on-chain action: bond, claim, receive |
-| CRDD bond | 50,000,000 CRDD (Board #1 rate) | Free to post; unlocks milestone claims; exit delay decays with your success |
+| CRDD bond | ~80,000 CRDD ≈ **US$5** (Board #1 rate) | Set in USD by the DAO, paid in CRDD — buy from the CRDD/WETH pool (live price: `python3 scripts/crdd_pool_price.py`). Free to post; unlocks milestone claims; exit delay decays with your success. Later rate changes never invalidate your existing bond. |
 
 Bonding is **free** (no fee on the way in). The 5% fee exists only on the way out — and shrinks toward zero delay as your successful-claim count grows.
 

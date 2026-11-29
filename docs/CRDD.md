@@ -25,6 +25,6 @@
 
 ## Emissions policy
 
-- Wages are minted/transferred from the DAO-controlled allocation per activated board. Board #1 total: 1,025,000,000 CRDD (1.02% of supply).
+- Wages are minted/transferred from the DAO-controlled allocation per activated board. Board #1 total: 50,000,000 CRDD (0.05% of supply, ~$3.1k notional at the Nov 2026 pool price).
 - Slashed bonds are **burned** — fraud provably shrinks supply.
 - 5% unbond fees accumulate in a fee sink, swept into CRDD liquidity by the DAO until the automated LP sweeper ships.
